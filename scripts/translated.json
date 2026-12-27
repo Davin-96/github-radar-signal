@@ -64,6 +64,7 @@
  "A feature-rich command-line audio/video downloader": "功能丰富的命令行音频/视频下载器",
  "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.": "适用于 Windows、macOS 和 Linux 上的 C# 和 .NET 的免费开源 IDE：逐步调试、热重载、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器以及 AI 编码代理可以使用的工具。",
  "A guide on how to use the Figma MCP server": "Figma MCP 服务器使用指南",
+ "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file": "使用 Blood 从头开始编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 都在一个文件中",
  "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
  "A high-throughput and memory-efficient inference and serving engine for LLMs": "一款高吞吐量、内存效率高的推理和Serving引擎，适用于LLM",
  "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.": "一个专为与 Stitch MCP 服务器配合使用而设计的 Agent Skills 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。",
